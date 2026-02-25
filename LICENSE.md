@@ -1,8 +1,9 @@
 # LICENSE — Creative Commons Attribution 4.0 International (CC BY 4.0)
 
+Creative Commons Attribution 4.0 International (CC BY 4.0)
 SPDX-License-Identifier: CC-BY-4.0
 
-Copyright (c) 2026 Omar Velazquez
+Copyright (c) 2026 Omar Francisco Velázquez Juárez
 
 This work is licensed under the Creative Commons Attribution 4.0 International License.
 

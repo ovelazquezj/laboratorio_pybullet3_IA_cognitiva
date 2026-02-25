@@ -248,6 +248,8 @@ python -c "import pybullet as p; p.connect(p.GUI); p.disconnect(); print('GUI ok
 ---
 
 ## 8. Licencia
+**Autor:** Mtro. Omar Francisco Velazquez Juárez
+**Año:** 2026
 
 Este proyecto se distribuye bajo **Creative Commons Attribution 4.0 International**.
 
