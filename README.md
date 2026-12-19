@@ -1,5 +1,7 @@
 # README — Laboratorio PyBullet Showcase (Local GUI + DIRECT)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25427648.svg)](https://doi.org/10.5281/zenodo.25427648)
+
 ## 1. Propósito
 
 Este laboratorio muestra capacidades clave de **PyBullet** en un flujo reproducible:
