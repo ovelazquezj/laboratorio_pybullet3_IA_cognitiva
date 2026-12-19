@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Laboratorio PyBullet Showcase: dinámica rígida y control de un robot articulado"
+abstract: >-
+  Laboratorio didáctico reproducible con PyBullet: dinámica rígida, gravedad, colisiones, fricción y restitución, y carga y control de un robot articulado (KUKA iiwa), en modo GUI local y DIRECT.
+authors:
+  - family-names: "Velazquez Juarez"
+    given-names: "Omar Francisco"
+    orcid: "https://orcid.org/0009-0000-0741-7237"
+repository-code: "https://github.com/ovelazquezj/laboratorio_pybullet3_IA_cognitiva"
+version: "1.0.0"
+license: CC-BY-4.0
+keywords:
+  - "PyBullet"
+  - "robotics"
+  - "physics simulation"
+  - "education"
+  - "cognitive AI"
